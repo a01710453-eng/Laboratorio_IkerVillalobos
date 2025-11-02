@@ -1,0 +1,35 @@
+1.⁠ ⁠Crea una carpeta nueva llamada "ejercicio" e inicializa el repositorio (está será el directorio de trabajo
+para este repositorio).
+ 2.⁠ ⁠Crea un archivo "instrucciones.txt" con este contenido y pégalo en la carpeta del repositorio.
+ 3.⁠ ⁠Crea en el directorio de trabajo un archivo de texto llamado "file-1.txt" que contenga algo (cualquier texto).
+ 4.⁠ ⁠Crea un segundo archivo de texto llamado "file-2.txt" sin contenido.
+ 5.⁠ ⁠Añade "file-1.txt" y "file-2.txt" al staging area pero no anadas "instrucciones.txt".
+Verifica
+
+ 6.⁠ ⁠Cambia el texto inicial que añadiste al archivo "file-1.txt".
+ 7.⁠ ⁠Ahora añade todos los archivos en el directorio de trabajo al staging area.
+Verifica
+
+ 8.⁠ ⁠Crea el primer commit.
+Verifica
+
+ 9.⁠ ⁠Crea una segunda rama llamada "rama2".
+10.⁠ ⁠Crea un tercer archivo de texto ("file-3.txt") a la carpeta de trabajo y añádelo a esta nueva rama.
+Verifica
+
+11.⁠ ⁠Realiza un nuevo commit.
+Verifica
+
+12.⁠ ⁠Añade el siguiente texto al archivo "file-3.txt": "Seré eliminado".
+13.⁠ ⁠Añade el archivo modificado al staging area.
+Verifica
+
+14.⁠ ⁠Deshaz el último cambio staged.
+Verifica
+
+15.⁠ ⁠Añade el siguiente texto al archivo "file-1.txt": "Añademe a la rama master/main".
+16.⁠ ⁠Haz un commit del último cambio.
+Verifica
+
+17.⁠ ⁠Realiza un merge de la rama "master" (o "main") con "rama2".
+18.⁠ ⁠Elimina la rama "rama2".
